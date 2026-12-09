@@ -10,6 +10,7 @@ $isStaff = in_array($role, ['admin', 'kasir'], true);
 
 $menuCount = (int) $pdo->query('SELECT COUNT(*) FROM menus')->fetchColumn();
 $stockTotal = (int) $pdo->query('SELECT COALESCE(SUM(stock), 0) FROM menus')->fetchColumn();
+$statusCounts = ['Menunggu' => 0, 'Diproses' => 0, 'Selesai' => 0, 'Dibatalkan' => 0];
 
 if ($isStaff) {
     $orderCount = (int) $pdo->query('SELECT COUNT(*) FROM orders')->fetchColumn();
@@ -24,7 +25,6 @@ if ($isStaff) {
     )->fetchAll();
 
     $statusRows = $pdo->query('SELECT status, COUNT(*) AS total FROM orders GROUP BY status')->fetchAll();
-    $statusCounts = ['Menunggu' => 0, 'Diproses' => 0, 'Selesai' => 0, 'Dibatalkan' => 0];
 
     foreach ($statusRows as $row) {
         $statusCounts[$row['status']] = (int) $row['total'];
