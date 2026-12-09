@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/img/logo-steak-house-agus.svg" alt="Logo Steak House Agus" width="180">
+  <img src="assets/img/logo-steak-house-agus.png" alt="Logo Steak House Agus" width="180">
 </p>
 
 # Steak House Agus

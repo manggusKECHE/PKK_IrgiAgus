@@ -28,7 +28,8 @@ $pageTitle = 'Steak Premium';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Steak House Agus menyajikan steak premium yang dipanggang sempurna, dengan suasana hangat dan pelayanan terbaik.">
     <title><?= e($pageTitle) ?> &middot; <?= e(APP_NAME) ?></title>
-    <link rel="icon" type="image/jpeg" href="<?= url('assets/img/t-bone-steak.jpg') ?>">
+    <link rel="icon" type="image/png" href="<?= url('assets/img/favicon.png') ?>">
+    <link rel="apple-touch-icon" href="<?= url('assets/img/apple-touch-icon.png') ?>">
     <link rel="stylesheet" href="<?= url('assets/css/style.css') ?>">
     <link rel="stylesheet" href="<?= url('assets/css/landing.css') ?>">
 </head>
@@ -37,7 +38,7 @@ $pageTitle = 'Steak Premium';
     <div class="landing-nav-shell">
         <a class="landing-brand" href="<?= url('index.php') ?>">
             <span class="landing-brand-mark">
-                <img src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak House Agus">
+                <img src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Logo Steak House Agus">
             </span>
             <span>STEAK HOUSE <b>AGUS</b></span>
         </a>
@@ -295,7 +296,7 @@ $pageTitle = 'Steak Premium';
         <div class="landing-footer-brand">
             <a class="landing-brand" href="<?= url('index.php') ?>">
                 <span class="landing-brand-mark">
-                    <img src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak House Agus">
+                    <img src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Logo Steak House Agus">
                 </span>
                 <span>STEAK HOUSE <b>AGUS</b></span>
             </a>

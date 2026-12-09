@@ -44,7 +44,8 @@ $items = $itemStatement->fetchAll();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Struk <?= e($order['order_code']) ?> &middot; <?= e(APP_NAME) ?></title>
-    <link rel="icon" type="image/jpeg" href="<?= url('assets/img/t-bone-steak.jpg') ?>">
+    <link rel="icon" type="image/png" href="<?= url('assets/img/favicon.png') ?>">
+    <link rel="apple-touch-icon" href="<?= url('assets/img/apple-touch-icon.png') ?>">
     <link rel="stylesheet" href="<?= url('assets/css/style.css') ?>">
 </head>
 <body class="receipt-body">
@@ -55,7 +56,7 @@ $items = $itemStatement->fetchAll();
 
     <main class="receipt-shell">
         <header class="receipt-head">
-            <img src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak House Agus">
+            <img src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Steak House Agus">
             <h1>STEAK HOUSE AGUS</h1>
             <p>Premium grilled steak &middot; Buka 10.00 - 22.00</p>
         </header>

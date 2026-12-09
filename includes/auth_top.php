@@ -7,7 +7,8 @@ $authTitle = $authTitle ?? 'Masuk';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($authTitle) ?> &middot; <?= e(APP_NAME) ?></title>
-    <link rel="icon" type="image/jpeg" href="<?= url('assets/img/t-bone-steak.jpg') ?>">
+    <link rel="icon" type="image/png" href="<?= url('assets/img/favicon.png') ?>">
+    <link rel="apple-touch-icon" href="<?= url('assets/img/apple-touch-icon.png') ?>">
     <link rel="stylesheet" href="<?= url('assets/css/style.css') ?>">
 </head>
 <body class="auth-body">
@@ -18,7 +19,7 @@ $authTitle = $authTitle ?? 'Masuk';
         <div class="auth-visual-content">
             <a class="auth-brand" href="<?= url('login.php') ?>">
                 <span class="brand-mark">
-                    <img src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak House Agus">
+                    <img src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Logo Steak House Agus">
                 </span>
                 <span>STEAK HOUSE <b>AGUS</b></span>
             </a>

@@ -13,7 +13,8 @@ if ($user === null) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($pageTitle) ?> &middot; <?= e(APP_NAME) ?></title>
-    <link rel="icon" type="image/jpeg" href="<?= url('assets/img/t-bone-steak.jpg') ?>">
+    <link rel="icon" type="image/png" href="<?= url('assets/img/favicon.png') ?>">
+    <link rel="apple-touch-icon" href="<?= url('assets/img/apple-touch-icon.png') ?>">
     <link rel="stylesheet" href="<?= url('assets/css/style.css') ?>">
 </head>
 <body>
@@ -25,7 +26,7 @@ if ($user === null) {
 
         <a class="brand" href="<?= url('dashboard.php') ?>">
             <span class="brand-mark">
-                <img src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak House Agus">
+                <img src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Logo Steak House Agus">
             </span>
             <span class="brand-text">STEAK HOUSE <b>AGUS</b></span>
         </a>

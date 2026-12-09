@@ -95,7 +95,7 @@ require __DIR__ . '/includes/header.php';
 ?>
 
 <section class="hero">
-    <img class="hero-image" src="<?= url('assets/img/t-bone-steak.jpg') ?>" alt="Steak panggang">
+    <img class="hero-image" src="<?= url('assets/img/logo-steak-house-agus.png') ?>" alt="Logo Steak House Agus">
     <div class="hero-overlay"></div>
     <div class="hero-content">
         <span class="eyebrow eyebrow-light">Steak House Agus</span>
