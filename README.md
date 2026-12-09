@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/img/logo-steak-house-agus.svg" alt="Logo Steak House Agus" width="180">
+</p>
+
 # Steak House Agus
 
 Aplikasi web pemesanan steak berbasis PHP dan MySQL. Pelanggan dapat melihat menu, memesan, memantau status pesanan, dan memberi rating; kasir mengelola pesanan; admin mengelola menu, stok, pengguna, dan laporan penjualan.
