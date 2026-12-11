@@ -124,8 +124,8 @@ if (is_post()) {
 
         $pdo->commit();
         cart_clear();
-        flash('success', 'Pesanan ' . $orderCode . ' berhasil dibuat. Silakan tunjukkan bukti pesanan ke kasir.');
-        redirect('history.php');
+        flash('success', 'Pesanan ' . $orderCode . ' berhasil dibuat. Silakan selesaikan pembayaran.');
+        redirect('payment.php?code=' . rawurlencode($orderCode));
     } catch (Throwable $exception) {
         if ($pdo->inTransaction()) {
             $pdo->rollBack();
@@ -280,7 +280,7 @@ require __DIR__ . '/includes/header.php';
                         <span class="pay-icon">QR</span>
                         <span class="pay-copy">
                             <strong>QRIS</strong>
-                            <small>Scan kode pembayaran</small>
+                            <small>Scan QR DANA</small>
                         </span>
                     </label>
 
@@ -292,6 +292,14 @@ require __DIR__ . '/includes/header.php';
                             <small>Transfer bank</small>
                         </span>
                     </label>
+                </div>
+
+                <div class="payment-qr" data-payment-detail="QRIS">
+                    <img src="<?= url('assets/img/qris-dana.png') ?>" alt="Kode QR DANA Steak House Agus">
+                    <div>
+                        <strong>Scan QR DANA</strong>
+                        <small>Scan QR ini menggunakan aplikasi DANA, lalu selesaikan pembayaran sesuai total pesanan.</small>
+                    </div>
                 </div>
 
                 <div class="checkout-customer">

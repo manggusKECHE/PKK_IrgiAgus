@@ -202,9 +202,17 @@
         }
 
         const paint = () => {
+            const selected = cards
+                .map((card) => qs('input[type="radio"]', card))
+                .find((input) => input && input.checked);
+
             cards.forEach((card) => {
                 const input = qs('input[type="radio"]', card);
                 card.classList.toggle('is-selected', Boolean(input && input.checked));
+            });
+
+            qsa('[data-payment-detail]').forEach((detail) => {
+                detail.classList.toggle('is-visible', Boolean(selected && detail.dataset.paymentDetail === selected.value));
             });
         };
 

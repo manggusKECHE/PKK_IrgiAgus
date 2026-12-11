@@ -84,11 +84,10 @@ if ($isStaff) {
     $primaryLabel = 'Pesan Sekarang';
     $secondaryAction = 'history.php';
     $secondaryLabel = 'Riwayat Pesanan';
-    $heroCopy = 'Steak pilihan siap menemani harimu. Pilih menu, atur kematangan, dan lanjutkan pembayaran dalam beberapa langkah.';
+    $heroCopy = 'Ada steak yang sedang menunggu untuk dimakan dan dapat atur kematangan dan berbagai saus yang lezat.';
     $lowStockMenus = [];
 }
 
-$firstName = explode(' ', trim($user['name']))[0];
 $pageTitle = 'Dashboard';
 
 require __DIR__ . '/includes/header.php';
@@ -99,13 +98,13 @@ require __DIR__ . '/includes/header.php';
     <div class="hero-overlay"></div>
     <div class="hero-content">
         <span class="eyebrow eyebrow-light">Steak House Agus</span>
-        <h1>Halo, <?= e($firstName) ?>.</h1>
+        <h1>Hai, manusia lapar.</h1>
         <p><?= e($heroCopy) ?></p>
         <div class="hero-actions">
             <a class="btn btn-yellow" href="<?= url($primaryAction) ?>"><?= e($primaryLabel) ?></a>
             <a class="btn btn-glass" href="<?= url($secondaryAction) ?>"><?= e($secondaryLabel) ?></a>
         </div>
-        <span class="hero-note"><i></i> Dapur buka sampai 22.00</span>
+        <span class="hero-note"><i></i> Toko buka 26 jam</span>
     </div>
 </section>
 

@@ -79,6 +79,10 @@ require __DIR__ . '/includes/header.php';
                         <strong><?= e($order['payment_method']) ?></strong>
                     </div>
 
+                    <?php if ($order['payment_status'] === 'Menunggu Konfirmasi' && $order['status'] !== 'Dibatalkan'): ?>
+                        <a class="btn btn-soft btn-sm" href="<?= url('payment.php?code=' . rawurlencode($order['order_code'])) ?>">Instruksi pembayaran</a>
+                    <?php endif; ?>
+
                     <?php if ($order['rating'] !== null): ?>
                         <div class="order-rating">
                             <span>Rating kamu</span>
